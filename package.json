@@ -1,0 +1,23 @@
+{
+  "name": "voice-ai-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "npm --prefix client run build",
+    "client:dev": "npm --prefix client run dev",
+    "check": "node --check server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.80.0",
+    "@openai/agents-realtime": "^0.22.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "ws": "^8.23.1"
+  }
+}

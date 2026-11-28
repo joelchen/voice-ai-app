@@ -1,5 +1,8 @@
 # Voice AI Investment Debate Arena
 
+- **Live Demo:** [AI Investment Debate Arena on Lovable](https://investmentdebate.lovable.app)
+- **Architecture & Presentation:** [Voice AI Investment Debate Architecture](https://claude.ai/artifact/3jC3UKgpMbt2UobEVoqJJ6)
+
 A React/Vite debate UI with a Node/Express WebSocket server, OpenAI Live speech transcription and delegated stock-metric tool calls, optional Inworld debate text generation, and optional Inworld speech output.
 
 ## Setup
